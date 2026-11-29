@@ -1,8 +1,8 @@
 # Tiny Tapeout project information
 project:
   title:        "BWSI bASICs MNIST NN"      # Project title
-  author:       "Simran Kaur"      # Your name
-  discord:      "simran__kaur"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  author:       "Simran Kaur, Mihir Kotamraju, Nimay Shah"      # Your name
+  discord:      "simran__kaur, mh2r, nimninja"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Classifies 7x7 handwritten digits with a 49-40-20-10 int4-weight neural network, weights streamed in"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     40000000      # Clock frequency in Hz (or 0 if not applicable)
